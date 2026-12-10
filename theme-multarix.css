@@ -151,6 +151,7 @@
 	--color-selection-fg: var(--color-primary-light-4);
 	
 	--color-markup-code-inline: var(--multarix-code-bg);
+	--color-markup-code-inline-dark: var(--multarix-bg);
 }
 
 
@@ -344,6 +345,10 @@ pre.code-block,
 }
 
 .markup code {
+	background-color: var(--color-markup-code-inline-dark);
+}
+
+code {
 	font-family: "Fira Code", monospace !important;
     font-variant-ligatures: contextual;
 }
