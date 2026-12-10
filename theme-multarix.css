@@ -340,6 +340,7 @@ pre.code-block,
 .markup:not(.markdown) {
 	background-color: var(--color-markup-code-inline);
 	border-radius: var(--border-radius);
+	padding: 1em;
 }
 
 .markup code {
@@ -476,7 +477,7 @@ input[type="checkbox"] {
 	border-radius: 0.15em;
 	transform: translateY(-0.075em);
 	
-	display: grid;
+	display: inline-grid;
 	place-content: center;
 }
 
@@ -593,3 +594,4 @@ a[aria-label*="forks"] {
 #delete-wiki-modal .text.red {
 	color: var(--multarix-accent) !important;
 }
+
